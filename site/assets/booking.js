@@ -5,11 +5,17 @@
     email: 'spillwerk@gmail.com',
     phone: '06-87433537',
     phoneLink: '+31687433537',
-    onsiteDays: [0, 3, 4, 6],        // zo, wo, do, za — aan huis 08-19 (full)
-    onsiteDaysEvening: [1,2,5],       // ma, di, vr — aan huis vanaf 17:00
-    onsiteHours: [8,9,10,11,12,13,14,15,16,17,18,19], // 08-20 op locatie (full days)
-    onsiteHoursEvening: [17,18,19],   // doordeweeks 17-20 op locatie
-    remoteHours: [18,19],            // elke dag 18-20 op afstand
+    // ▼ AANPASSEN als je rooster verandert ▼
+    // Bewust conservatief gezet (sept 2026): met een stage van 40 u/wk zijn hele
+    // weekdagen niet waar te maken. Onderbeloven en nakomen is beter dan het
+    // omgekeerde. Krijg je een vaste vrije dag, zet die dan in onsiteDays én
+    // pas de tekst op boeken/index.html aan.
+    onsiteDays: [0, 6],              // zo, za — aan huis, hele dag
+    onsiteDaysEvening: [1,2,3,4,5],   // ma t/m vr — aan huis in de avond
+    onsiteHours: [8,9,10,11,12,13,14,15,16,17,18], // 08:00-19:00 op locatie (laatste slot start 18:00)
+    onsiteHoursEvening: [17,18],      // doordeweeks 17:00-19:00 op locatie
+    remoteHours: [18,19],            // elke dag 18:00-20:00 op afstand
+    // ▲ AANPASSEN ▲
     icsProdId: '-//Spilwerk//Afspraak//NL',
   };
   const SERVICE_LABELS = {

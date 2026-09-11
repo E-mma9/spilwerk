@@ -13,13 +13,17 @@
 <header class="site-header">
   <div class="container">
     <a class="brand" href="../"><span class="brand-dot" aria-hidden="true"></span> Spilwerk</a>
-    <nav>
-      <a class="btn-ghost hide-sm" href="../diensten/">Wat ik doe</a>
-      <a class="btn-ghost hide-sm" href="../prijzen/">Prijzen</a>
-      <a class="btn-ghost hide-sm" href="../over/">Over mij</a>
-      <a class="btn-ghost hide-sm" href="../boeken/">Afspraak</a>
-      <a class="btn btn-primary" href="tel:+31687433537">06-87433537</a>
+    <nav class="site-nav" id="site-nav">
+      <a href="../diensten/">Wat ik doe</a>
+      <a href="../prijzen/">Prijzen</a>
+      <a href="../zakelijk/">Zakelijk</a>
+      <a href="../over/">Over mij</a>
+      <a href="../boeken/">Afspraak</a>
     </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary" href="tel:+31687433537">06-87433537</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu openen"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
 <main>
@@ -46,7 +50,7 @@
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
 
         <label style="display:grid;gap:.3rem;">Bedrijfsnaam
-          <input name="bedrijf" required placeholder="Bijv. Mufide Hair & Art" data-fs-field style="padding:.7rem .8rem;border:1px solid #e6ddd0;border-radius:10px;font:inherit;">
+          <input name="bedrijf" required placeholder="Bijv. Jansen Interieur" data-fs-field style="padding:.7rem .8rem;border:1px solid #e6ddd0;border-radius:10px;font:inherit;">
           <span data-fs-error="bedrijf" style="font-size:.85rem;color:#a33;"></span>
         </label>
 
@@ -96,9 +100,12 @@
 </main>
 <footer class="site-footer">
   <div class="container">
-    <span>© 2025 Spilwerk — Emmanuel Tekle · Twente</span>
-    <span><a class="link" href="mailto:spillwerk@gmail.com">spillwerk@gmail.com</a></span>
+    <span>&copy; 2026 Spilwerk &mdash; Emmanuel Tekle &middot; Enschede &middot; heel Overijssel</span>
+    <span><a class="link" href="../zakelijk/">Zakelijk</a> &middot; <a class="link" href="../blog/">Tips</a> &middot; <a class="link" href="../privacy/">Privacy</a> &middot; <a class="link" href="https://g.page/r/CahMjwgVmxX7EBM/review" target="_blank" rel="noopener">Review achterlaten</a> &middot; <a class="link" href="mailto:spillwerk@gmail.com">spillwerk@gmail.com</a></span>
   </div>
 </footer>
+<script src="../assets/script.js"></script>
+<script>window.goatcounter={no_onload:location.protocol==='file:'||location.hostname==='localhost'};</script>
+<script data-goatcounter="https://spilwerk.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

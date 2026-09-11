@@ -42,14 +42,7 @@
     {"@type": "City", "name": "Haaksbergen"},
     {"@type": "City", "name": "Zwolle"},
     {"@type": "City", "name": "Deventer"}
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "0",
-    "bestRating": "5",
-    "worstRating": "1"
-  }
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -73,7 +66,7 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Komen jullie ook in Borne, Haaksbergen of Almelo?",
+      "name": "Kom je ook in Borne, Haaksbergen of Almelo?",
       "acceptedAnswer": {"@type": "Answer", "text": "Ja. Ik kom in heel Twente zonder voorrijkosten: Enschede, Hengelo, Almelo, Borne, Oldenzaal, Haaksbergen en daar omheen. Daarbuiten in Overijssel (Zwolle, Deventer, Kampen) reken ik €30 voorrijkosten. De rest van het tarief blijft hetzelfde: €60 eerste uur, daarna €15 per kwartier."}
     },
     {
@@ -88,12 +81,12 @@
     },
     {
       "@type": "Question",
-      "name": "Geven jullie garantie — werkt het niet, wat dan?",
+      "name": "Geven je garantie — werkt het niet, wat dan?",
       "acceptedAnswer": {"@type": "Answer", "text": "Werkt het niet, dan betaal je niets voor de reparatiepoging. Blijkt hardware al kapot vóórdat ik begin (bijv. defecte router of glasvezelkastje), dan reken ik alleen voorrijden en de tijd voor diagnose, niet het volle tarief."}
     },
     {
       "@type": "Question",
-      "name": "Helpen jullie ook met Ziggo of KPN glasvezel?",
+      "name": "Helpen je ook met Ziggo of KPN glasvezel?",
       "acceptedAnswer": {"@type": "Answer", "text": "Ja, beide. Ik meet snelheid bekabeld vs. wifi, check modem en router, en bel zo nodig met de provider — jij hoeft niet in de wacht. Ziggo (kabel) en KPN/glasvezel (Odido, Delta) komen allemaal voorbij."}
     }
   ]
@@ -115,16 +108,17 @@
 <header class="site-header">
   <div class="container">
     <a class="brand" href="../../"><span class="brand-dot" aria-hidden="true"></span> Spilwerk</a>
-    <nav>
-      <a class="btn-ghost hide-sm" href="../../diensten/">Wat ik doe</a>
-      <a class="btn-ghost hide-sm" href="../../prijzen/">Prijzen</a>
-      <a class="btn-ghost hide-sm" href="../../over/">Over mij</a>
-      <a class="btn-ghost hide-sm" href="../../boeken/">Afspraak</a>
-      <a class="btn btn-primary" href="../../#contact">
-        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        Bel of app me
-      </a>
+    <nav class="site-nav" id="site-nav">
+      <a href="../../diensten/">Wat ik doe</a>
+      <a href="../../prijzen/">Prijzen</a>
+      <a href="../../zakelijk/">Zakelijk</a>
+      <a href="../../over/">Over mij</a>
+      <a href="../../boeken/">Afspraak</a>
     </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary" href="tel:+31687433537">06-87433537</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu openen"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
 <main id="top">
@@ -168,15 +162,15 @@
         <p>Mijn voordeel: ik zie je woning, meet ter plekke en leg rustig uit wat je zelf kunt onthouden. <a class="link" href="../../diensten/">Meer over wifi &amp; internet</a> en andere <a class="link" href="../../diensten/">diensten die ik doe</a>.</p>
 
         <h2>Veelgestelde vragen</h2>
-        <h3>Komen jullie ook in Borne, Haaksbergen of Almelo?</h3>
+        <h3>Kom je ook in Borne, Haaksbergen of Almelo?</h3>
         <p>Ja — heel Twente zonder voorrijkosten. Enschede, Hengelo, Almelo, Borne, Oldenzaal, Haaksbergen: allemaal €60 eerste uur. Rest van Overijssel +€30.</p>
         <h3>Moet ik een nieuwe router kopen?</h3>
         <p>Meestal niet. Zo'n 70% los ik op met plaatsing en instelling. Als een nieuwe wél helpt (bijv. oude single-band router), geef ik 2 opties zonder verkoopdruk — jij kiest.</p>
         <h3>Hoe snel kun je langskomen?</h3>
         <p>Reactie binnen 1 werkdag. Bezoek vaak binnen 2–3 dagen, ook 's avonds of weekend mogelijk zonder toeslag.</p>
-        <h3>Geven jullie garantie?</h3>
+        <h3>Geven je garantie?</h3>
         <p>Werkt het niet → geen kosten voor de poging. Is hardware al kapot vóór ik begin (defecte router/modem), dan reken ik alleen voorrijden en diagnose.</p>
-        <h3>Helpen jullie ook met Ziggo of KPN glasvezel?</h3>
+        <h3>Helpen je ook met Ziggo of KPN glasvezel?</h3>
         <p>Ja, beide. Ik meet bekabeld vs. wifi en regel het provider-contact als dat nodig is.</p>
 
         <div class="cta-band" style="background:#FBF6EE;border:1px solid #e8e0d0;border-radius:16px;padding:1.5rem;margin-top:2rem">
@@ -192,9 +186,8 @@
 </main>
 <footer class="site-footer">
   <div class="container">
-    <span>© 2025 Spilwerk — Emmanuel Tekle</span>
-    <span>Twente · Heel Overijssel</span>
-    <span><a class="link" href="https://g.page/r/CahMjwgVmxX7EBM/review" target="_blank" rel="noopener">Al geholpen? Laat een review achter</a></span>
+    <span>&copy; 2026 Spilwerk &mdash; Emmanuel Tekle &middot; Enschede &middot; heel Overijssel</span>
+    <span><a class="link" href="../../zakelijk/">Zakelijk</a> &middot; <a class="link" href="../../blog/">Tips</a> &middot; <a class="link" href="../../privacy/">Privacy</a> &middot; <a class="link" href="https://g.page/r/CahMjwgVmxX7EBM/review" target="_blank" rel="noopener">Review achterlaten</a> &middot; <a class="link" href="mailto:spillwerk@gmail.com">spillwerk@gmail.com</a></span>
   </div>
 </footer>
 <script src="../../assets/script.js"></script>

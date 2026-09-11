@@ -1,5 +1,9 @@
 // Spilwerk — minimal interactions
 (() => {
+  const PHONE_DISPLAY = '06-87433537';
+  const PHONE_LINK = '+31687433537';
+  const EMAIL = 'spillwerk@gmail.com';
+
   // ── Reveal-on-scroll ─────────────────────────────────────────────
   const els = document.querySelectorAll('.reveal');
   if (!('IntersectionObserver' in window) || els.length === 0) {
@@ -13,63 +17,49 @@
     els.forEach(el => io.observe(el));
   }
 
-  // ── Mark current nav link ────────────────────────────────────────
-  const path = location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.nav a').forEach(a => {
-    const href = a.getAttribute('href') || '';
-    if (href.endsWith(path) && path !== 'index.html') a.setAttribute('aria-current', 'page');
-  });
-
-  // ── Contact form (mailto fallback) ───────────────────────────────
-  const form = document.querySelector('form[data-mailto]');
-  if (form) {
-    form.addEventListener('submit', (ev) => {
-      ev.preventDefault();
-      const f = new FormData(form);
-      const subject = encodeURIComponent('Spilwerk — aanvraag van ' + (f.get('name') || ''));
-      const body = encodeURIComponent(
-        `Naam: ${f.get('name') || ''}\nBedrijf: ${f.get('company') || ''}\nE-mail: ${f.get('email') || ''}\n\nWat speelt er:\n${f.get('message') || ''}`
-      );
-      location.href = `mailto:admin@spilwerk.nl?subject=${subject}&body=${body}`;
+  // ── Mobiel menu ──────────────────────────────────────────────────
+  const navToggle = document.querySelector('.nav-toggle');
+  const siteNav = document.getElementById('site-nav');
+  if (navToggle && siteNav) {
+    const setNav = (open) => {
+      siteNav.classList.toggle('is-open', open);
+      navToggle.setAttribute('aria-expanded', String(open));
+      navToggle.setAttribute('aria-label', open ? 'Menu sluiten' : 'Menu openen');
+    };
+    navToggle.addEventListener('click', () => setNav(!siteNav.classList.contains('is-open')));
+    siteNav.addEventListener('click', (e) => { if (e.target.tagName === 'A') setNav(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setNav(false); });
+    document.addEventListener('click', (e) => {
+      if (!siteNav.contains(e.target) && !navToggle.contains(e.target)) setNav(false);
     });
+    // Het menu blijft in beeld bij het wisselen naar desktop-breedte
+    window.addEventListener('resize', () => { if (window.innerWidth > 900) setNav(false); });
   }
 
-  // ── Floating contact widget ──────────────────────────────────────
-  // Hide on the contact page itself (redundant there).
-  const onContactPage = path.endsWith('contact.html');
-  if (!onContactPage) injectContactWidget();
+  // ── Huidige pagina markeren in de nav ────────────────────────────
+  const here = location.pathname.replace(/index\.html$/, '');
+  document.querySelectorAll('.site-nav a').forEach(a => {
+    const target = new URL(a.getAttribute('href'), location.href).pathname.replace(/index\.html$/, '');
+    if (target === here) a.setAttribute('aria-current', 'page');
+  });
+
+  // ── Portret: val terug op initialen als de foto ontbreekt ────────
+  document.querySelectorAll('.portrait img').forEach(img => {
+    const fail = () => img.closest('.portrait').classList.add('no-photo');
+    img.addEventListener('error', fail);
+    if (img.complete && img.naturalWidth === 0) fail();
+  });
+
+  // ── Zwevend contact-widget ───────────────────────────────────────
+  if (!document.body.hasAttribute('data-no-widget')) injectContactWidget();
 
   function injectContactWidget() {
-    // ▼ EDIT HERE ▼ — zet je zakelijke 06-nummer in 'whatsapp' en 'phone'
-    //   E.164-formaat zonder spaties of streepjes, bv. '+31612345678'
-    //   Op null laten staan = die optie verschijnt niet.
-    const CONTACT = {
-      email:    'admin@spilwerk.nl',
-      whatsapp: '+31687433537',
-      phone: '06-87433537',
-    };
-    // ▲ EDIT HERE ▲
-
     const channels = [
-      CONTACT.email && {
-        label: 'Mail',
-        sub:   CONTACT.email,
-        href:  `mailto:${CONTACT.email}?subject=${encodeURIComponent('Spilwerk — vraag')}`,
-      },
-      CONTACT.whatsapp && {
-        label: 'WhatsApp',
-        sub:   'Direct chatten',
-        href:  `https://wa.me/${CONTACT.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent('Hoi Emmanuel, ik kom van Spilwerk.nl — ')}`,
-        external: true,
-      },
-      CONTACT.phone && {
-        label: 'Bel direct',
-        sub:   formatPhone(CONTACT.phone),
-        href:  `tel:${CONTACT.phone}`,
-      },
-    ].filter(Boolean);
-
-    if (channels.length === 0) return;
+      { label: 'WhatsApp', sub: 'Direct chatten', external: true,
+        href: `https://wa.me/${PHONE_LINK.replace(/\D/g, '')}?text=${encodeURIComponent('Hoi Emmanuel, ik kom van Spilwerk.nl — ')}` },
+      { label: 'Bel direct', sub: PHONE_DISPLAY, href: `tel:${PHONE_LINK}` },
+      { label: 'Mail', sub: EMAIL, href: `mailto:${EMAIL}?subject=${encodeURIComponent('Spilwerk — vraag')}` },
+    ];
 
     const root = document.createElement('div');
     root.className = 'contact-widget';
@@ -100,15 +90,5 @@
     toggle.addEventListener('click', () => open());
     document.addEventListener('click', (e) => { if (!root.contains(e.target)) open(false); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') open(false); });
-  }
-
-  function formatPhone(p) {
-    // +31612345678 → 06 12 34 56 78  (only for display; href stays raw)
-    const digits = p.replace(/\D/g, '');
-    if (digits.startsWith('31') && digits.length === 11) {
-      const local = '0' + digits.slice(2);
-      return local.replace(/(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})/, '$1 $2 $3 $4 $5');
-    }
-    return p;
   }
 })();

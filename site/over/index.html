@@ -3,56 +3,94 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-<title>Over Emmanuel — wie er langskomt · Spilwerk</title>
-<meta name="description" content="Emmanuel Tekle uit Enschede: HBO ICT, systeembeheerder. Rustig uitleggen, geen jargon. IT-hulp in Overijssel." />
+<title>Over Emmanuel — wie er bij je langskomt · Spilwerk</title>
+<meta name="description" content="Emmanuel Tekle uit Enschede: systeembeheerder, HBO ICT (Cybersecurity & Cloud), helpt sinds 2024 mensen thuis met hun computer. Rustig uitleggen, geen jargon, geen verkooppraatje." />
 <link rel="canonical" href="https://spilwerk.nl/over/" />
-<meta property="og:title" content="Over Emmanuel — wie er langskomt · Spilwerk" />
-<meta property="og:description" content="Emmanuel Tekle uit Enschede: HBO ICT, systeembeheerder. Rustig uitleggen, geen jargon. IT-hulp in Overijssel." />
+<meta property="og:title" content="Over Emmanuel — wie er bij je langskomt · Spilwerk" />
+<meta property="og:description" content="Systeembeheerder uit Enschede, helpt sinds 2024 mensen thuis met hun computer. Rustig uitleggen, geen jargon." />
 <meta property="og:locale" content="nl_NL" />
 <meta property="og:site_name" content="Spilwerk" />
 <link rel="stylesheet" href="../assets/style.css" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%234A7C59'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23FBF6EE'/%3E%3C/svg%3E" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Spilwerk","description":"Vriendelijke IT-hulp in Overijssel. Computer, wifi, telefoon en veilig online.","url":"https://spilwerk.nl/over/","telephone":"+31687433537","email":"spillwerk@gmail.com","priceRange":"€€","currenciesAccepted":"EUR","address":{"@type":"PostalAddress","addressLocality":"Enschede","addressRegion":"Overijssel","addressCountry":"NL"},"areaServed":[{"@type":"City","name":"Enschede"},{"@type":"City","name":"Hengelo"},{"@type":"City","name":"Almelo"},{"@type":"AdministrativeArea","name":"Overijssel"}],"geo":{"@type":"GeoCoordinates","latitude":52.2215,"longitude":6.8937}}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Spilwerk","description":"Vriendelijke IT-hulp aan huis in Overijssel. Computer, wifi, telefoon en veilig online.","url":"https://spilwerk.nl/over/","telephone":"+31687433537","email":"spillwerk@gmail.com","priceRange":"€€","currenciesAccepted":"EUR","founder":{"@type":"Person","name":"Emmanuel Tekle","jobTitle":"Systeembeheerder"},"address":{"@type":"PostalAddress","addressLocality":"Enschede","addressRegion":"Overijssel","addressCountry":"NL"},"areaServed":[{"@type":"City","name":"Enschede"},{"@type":"City","name":"Hengelo"},{"@type":"City","name":"Almelo"},{"@type":"AdministrativeArea","name":"Overijssel"}],"geo":{"@type":"GeoCoordinates","latitude":52.2215,"longitude":6.8937}}
 </script>
 </head>
 <body>
 <header class="site-header">
   <div class="container">
     <a class="brand" href="../"><span class="brand-dot" aria-hidden="true"></span> Spilwerk</a>
-    <nav>
-      <a class="btn-ghost hide-sm" href="../diensten/">Wat ik doe</a>
-      <a class="btn-ghost hide-sm" href="../prijzen/">Prijzen</a>
-      <a class="btn-ghost hide-sm" href="../over/">Over mij</a>
-      <a class="btn-ghost hide-sm" href="../boeken/">Afspraak</a>
-      <a class="btn btn-primary" href="tel:+31687433537">06-87433537</a>
+    <nav class="site-nav" id="site-nav">
+      <a href="../diensten/">Wat ik doe</a>
+      <a href="../prijzen/">Prijzen</a>
+      <a href="../zakelijk/">Zakelijk</a>
+      <a href="../over/">Over mij</a>
+      <a href="../boeken/">Afspraak</a>
     </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary" href="tel:+31687433537">06-87433537</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu openen"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
 <main id="top">
 
 <section class="section">
-  <div class="container" style="max-width:640px">
+  <div class="container">
     <span class="eyebrow">Over mij</span>
     <h1>Hoi, ik ben Emmanuel.</h1>
-    <p class="lede">Ik woon in Enschede, studeer HBO ICT (Cybersecurity & Cloud) en werk als systeembeheerder. Al jaren help ik mensen met hun computer.</p>
-    <p>Ik leg rustig uit wat ik doe. Geen jargon. Je kijkt mee en weet wat er gebeurt.</p>
-    <p>Reactie binnen 1 werkdag. Bezoek kan 's avonds of in het weekend, zonder toeslag. Meer over mijn werk: <a class="link" href="../werk/tankstation.html">Total Tankstation app</a>.</p>
+
+    <div class="intro" style="margin-bottom:1.5rem">
+      <div class="portrait">
+        <!-- TODO Emmanuel: zet een normale foto van jezelf op assets/emmanuel.jpg (vierkant, minimaal 600x600).
+             Niet te formeel: gewoon jij, daglicht, vriendelijk gezicht. Dit is het belangrijkste
+             element op de hele site — mensen laten een vreemde in huis en willen eerst een gezicht.
+             Zolang de foto er niet staat, toont de site automatisch een groene cirkel met "ET". -->
+        <img src="../assets/emmanuel.jpg" alt="Emmanuel Tekle, oprichter van Spilwerk" width="300" height="300" />
+      </div>
+      <div class="intro-text">
+        <p class="lede" style="margin:0">Ik woon in Enschede, ik ben systeembeheerder (tweede lijn) en ik studeer HBO ICT, richting Cybersecurity &amp; Cloud. Spilwerk is mijn eigen eenmanszaak — als je belt, krijg je mij, en ik kom ook zelf langs.</p>
+      </div>
+    </div>
+
+    <div class="prose">
+      <p>Hoe dit begon: in 2024 ging ik bij mensen thuis langs om hun computer te helpen. Wat me toen opviel, is dat het probleem bijna nooit het echte probleem was. Iemand belde over een trage laptop, maar wat er eigenlijk speelde was dat ze niet meer durfden te klikken. Ze waren bang om iets kapot te maken, of ze hadden eerder iemand over de vloer gehad die het in vijf minuten had "opgelost" zonder uit te leggen wat hij deed.</p>
+
+      <p>Dat is waarom ik het rustig doe. Ik ga naast je zitten in plaats van jouw stoel over te nemen. Je kijkt mee op je eigen scherm, ik vertel wat ik doe en waarom, en ik gebruik geen woorden waarvan ik weet dat ze niets betekenen voor je. Aan het eind weet je niet alleen dat het werkt, maar ook een beetje waarom het eerder niet werkte. Vragen mag zo vaak als je wil — dat uur is toch al ingepland.</p>
+
+      <h2>Waarom ik niet doe alsof ik een groot bedrijf ben</h2>
+      <p>Ik doe Spilwerk naast mijn baan en mijn studie. Dat zeg ik er meteen bij, want het heeft twee gevolgen die je moet weten. Het eerste is een nadeel: ik ben er niet doordeweeks om negen uur 's ochtends, en ik beloof je nooit dat ik binnen vier uur op de stoep sta. Ik reageer binnen één werkdag, en dat maak ik dan ook waar.</p>
+
+      <p>Het tweede is juist een voordeel. Omdat mijn avonden en weekenden mijn werktijd zijn, kom ik langs op het moment dat de winkels in het centrum dicht zijn. Je hoeft geen vrije dag te nemen en je betaalt er geen toeslag voor. Zaterdagochtend tien uur kost hetzelfde als woensdagmiddag.</p>
+
+      <h2>Wat ik doe als ik het niet weet</h2>
+      <p>Dan zeg ik dat. IT is te groot om alles van te weten, en iemand die nooit "dat weet ik niet" zegt, is gevaarlijker dan iemand die het wel zegt. Kan ik het niet, dan betaal je niets voor de poging en denk ik met je mee wie het wél kan — een reparatiewinkel voor een kapot scherm, een lab voor dataherstel. Ik heb er niets aan om je iets te verkopen waar je vervolgens niet mee geholpen bent, want in Twente vertellen mensen dat aan elkaar door.</p>
+
+      <h2>Niet alleen thuis</h2>
+      <p>Naast de bezoeken aan huis werk ik ook voor zzp'ers en kleine kantoren: werkplekken inrichten, back-ups die echt getest zijn, bestanden op orde. En ik bouw af en toe iets groters — voor een tankstation maakte ik een webapplicatie voor hun dagelijkse administratie. Dat is geen hoofdaanbod, maar het geeft wel aan waar mijn grens ligt.</p>
+
+      <p style="margin-top:1.5rem"><a class="link" href="../werk/tankstation.html">Bekijk de case: Total Tankstation →</a><br /><a class="link" href="../zakelijk/">Zakelijke pakketten voor bedrijven tot 15 medewerkers →</a></p>
+    </div>
   </div>
 </section>
-<section class="section-tight">
-  <div class="container" style="text-align:center">
-    <a class="btn btn-primary" href="tel:+31687433537">Bel 06-87433537</a>
-    <a class="btn btn-secondary" href="../boeken/">Plan een afspraak</a>
+
+<section class="cta-band">
+  <div class="container">
+    <h2>Zin om het gewoon te laten oplossen?</h2>
+    <p>Bel of app me. Vertel in je eigen woorden wat er gebeurt — ik stel de rest van de vragen wel.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="tel:+31687433537">Bel 06-87433537</a>
+      <a class="btn btn-secondary" href="https://wa.me/31687433537" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-secondary" href="../boeken/">Plan een afspraak</a>
+    </div>
   </div>
 </section>
 
 </main>
 <footer class="site-footer">
   <div class="container">
-    <span>© 2025 Spilwerk — Emmanuel Tekle · Twente · heel Overijssel</span>
-    <span><a class="link" href="https://g.page/r/CahMjwgVmxX7EBM/review" target="_blank" rel="noopener">Review achterlaten</a> · <a class="link" href="mailto:spillwerk@gmail.com">spillwerk@gmail.com</a></span>
+    <span>&copy; 2026 Spilwerk &mdash; Emmanuel Tekle &middot; Enschede &middot; heel Overijssel</span>
+    <span><a class="link" href="../zakelijk/">Zakelijk</a> &middot; <a class="link" href="../blog/">Tips</a> &middot; <a class="link" href="../privacy/">Privacy</a> &middot; <a class="link" href="https://g.page/r/CahMjwgVmxX7EBM/review" target="_blank" rel="noopener">Review achterlaten</a> &middot; <a class="link" href="mailto:spillwerk@gmail.com">spillwerk@gmail.com</a></span>
   </div>
 </footer>
 <script src="../assets/script.js"></script>

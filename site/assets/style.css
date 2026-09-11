@@ -97,3 +97,87 @@ p{margin:0 0 1em}
 .bk-form textarea{min-height:5rem;resize:vertical}
 .bk-success{margin-top:1rem;background:#dce9dd;border:1px solid var(--accent);border-radius:12px;padding:1rem}
 .bk-form-footer{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+/* ─────────────────────────────────────────────────────────────
+   Toegevoegd sept 2026 — mobiel menu, portret, stappen, pakketten
+   ───────────────────────────────────────────────────────────── */
+/* Header + mobiel menu */
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.site-nav{display:flex;gap:.25rem;align-items:center}
+.site-nav a{font-size:.9rem;padding:.4rem .7rem;font-weight:500;border-radius:999px}
+.site-nav a:hover{color:var(--warm-2)}
+.site-nav a[aria-current="page"]{color:var(--accent-2);font-weight:700}
+.nav-toggle{display:none;flex-direction:column;justify-content:center;gap:4px;width:44px;height:44px;padding:0 11px;background:#fff;border:1.5px solid var(--paper-3);border-radius:12px;cursor:pointer}
+.nav-toggle span{display:block;height:2px;background:var(--ink);border-radius:2px;transition:transform .18s,opacity .18s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:900px){
+  .nav-toggle{display:flex}
+  .site-nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--paper);border-bottom:1px solid var(--paper-3);box-shadow:0 12px 24px rgba(42,42,40,.08);padding:.5rem var(--gutter) 1rem;display:none}
+  .site-nav.is-open{display:flex}
+  .site-nav a{font-size:1.05rem;font-weight:600;padding:.85rem .25rem;border-bottom:1px solid var(--paper-3);border-radius:0}
+  .site-nav a:last-child{border-bottom:0}
+  .site-header .container{position:relative}
+}
+/* Portret — valt terug op initialen als de foto er nog niet is */
+.portrait{position:relative;flex:0 0 auto;width:var(--pw,148px);height:var(--pw,148px);border-radius:50%;overflow:hidden;background:var(--accent);border:3px solid #fff;box-shadow:0 6px 18px rgba(42,42,40,.12)}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.portrait::after{content:"ET";position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:calc(var(--pw,148px) / 3);letter-spacing:-.02em}
+.portrait.no-photo img{display:none}
+.portrait.no-photo::after{display:flex}
+.intro{display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap;margin-top:1.5rem}
+.intro-text{flex:1 1 260px;min-width:0}
+.intro-text p{margin:0;color:var(--ink-2);font-size:.95rem}
+.intro-text b{color:var(--ink)}
+/* Garantie-strip onder de hero */
+.promise{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.75rem;margin-top:1.75rem}
+.promise div{background:#fff;border:1px solid var(--paper-3);border-left:3px solid var(--accent);border-radius:10px;padding:.85rem 1rem}
+.promise b{display:block;font-size:.95rem}
+.promise span{font-size:.85rem;color:var(--ink-2)}
+/* Zo werkt het */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1.5rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--paper-3);border-radius:var(--radius);padding:1.25rem 1.4rem}
+.step::before{counter-increment:step;content:counter(step);display:flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:.95rem;margin-bottom:.6rem}
+.step h3{margin:0 0 .25rem;font-size:1.05rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+/* Plaatsen-chips */
+.places{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem;padding:0;list-style:none}
+.places li{font-size:.85rem;background:var(--paper-2);border:1px solid var(--paper-3);border-radius:999px;padding:.3rem .7rem;color:var(--ink-2)}
+/* Pakketkaarten (zakelijk) */
+.pkgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin-top:1.5rem}
+.pkg{background:#fff;border:1px solid var(--paper-3);border-radius:var(--radius);padding:1.5rem;display:flex;flex-direction:column}
+.pkg.is-featured{border:2px solid var(--accent);box-shadow:0 8px 22px rgba(74,124,89,.12)}
+.pkg-tag{display:inline-block;align-self:flex-start;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;background:var(--accent);color:#fff;border-radius:999px;padding:.2rem .6rem;margin-bottom:.6rem}
+.pkg h3{margin:0 0 .2rem;font-size:1.2rem}
+.pkg .pkg-for{font-size:.85rem;color:var(--ink-3);margin:0 0 .9rem}
+.pkg .pkg-price{font-size:1.7rem;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.pkg .pkg-price small{font-size:.8rem;font-weight:600;color:var(--ink-3);letter-spacing:0}
+.pkg ul{margin:1rem 0 1.25rem;padding:0;list-style:none;display:grid;gap:.45rem}
+.pkg li{font-size:.92rem;color:var(--ink-2);padding-left:1.4rem;position:relative}
+.pkg li::before{content:"";position:absolute;left:0;top:.45em;width:.55rem;height:.3rem;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
+.pkg .btn{margin-top:auto;align-self:flex-start}
+/* FAQ */
+.faq{margin-top:1.5rem;border:1px solid var(--paper-3);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq details{border-bottom:1px solid var(--paper-3)}
+.faq details:last-child{border-bottom:0}
+.faq summary{cursor:pointer;padding:.95rem 1.1rem;font-weight:700;font-size:.98rem;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--accent);font-weight:800}
+.faq details[open] summary::after{content:"\2013"}
+.faq details p{margin:0;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+/* Klantquotes — leeg tot er echte reviews zijn */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1.5rem}
+.quote{background:#fff;border:1px solid var(--paper-3);border-radius:var(--radius);padding:1.25rem 1.4rem}
+.quote p{margin:0 0 .6rem;font-size:.96rem;color:var(--ink);font-style:italic}
+.quote cite{font-size:.85rem;color:var(--ink-3);font-style:normal}
+/* Opvallende slot-CTA */
+.cta-band{background:var(--paper-2);border-top:1px solid var(--paper-3);border-bottom:1px solid var(--paper-3);padding:2.5rem 0;margin-top:2.5rem}
+.cta-band .container{text-align:center;max-width:600px}
+.cta-band h2{margin-bottom:.4rem}
+.cta-band p{color:var(--ink-2)}
+.cta-row{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap;margin-top:1.25rem}
+/* Prose (over, privacy) */
+.prose{max-width:38em}
+.prose h2{font-size:1.35rem;margin-top:2rem}
+.prose p,.prose li{color:var(--ink-2)}
+.prose li{margin-bottom:.4rem}

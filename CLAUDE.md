@@ -14,18 +14,19 @@ Werkmap voor **Spilwerk**, eenmanszaak (in voorbereiding) van Emmanuel Tekle. **
 
 | Map | Wat |
 |---|---|
-| `site/` | Website met zes pagina's: `index.html` (home + contact + boeken-widget), `boeken/` (volledige boekingspagina), `diensten/`, `prijzen/`, `over/`, plus de case study `werk/tankstation.html`. Statisch HTML/CSS/JS, **geen build-step** — header, footer en scripts staan dus in elk bestand apart. Wijzig je de nav, het telefoonnummer of de footer, doe dat in **alle zes** de HTML-bestanden. Boekingslogica staat in `site/assets/booking.js` + styles in `site/assets/style.css` (booking-sectie). |
+| `site/` | Website met **14 HTML-pagina's**: `index.html` (home, particulier), `diensten/`, `prijzen/` (particulier), `zakelijk/` (MKB-pakketten), `over/`, `boeken/` (boekingswidget), `afspraak/` (korte bel/app-pagina), `quickscan/` + `quickscan/bedankt.html`, `blog/` (index) + twee artikelen, `privacy/`, en de case study `werk/tankstation.html`. Statisch HTML/CSS/JS, **geen build-step** — header, footer en scripts staan dus in elk bestand apart. Wijzig je de nav, het telefoonnummer of de footer, doe dat in **alle 14** de bestanden (let op het juiste pad-prefix: `./`, `../` of `../../`). Boekingslogica in `site/assets/booking.js`, interacties (mobiel menu, portret-fallback, contact-widget) in `site/assets/script.js`, styles in `site/assets/style.css`. |
 | `leadgen/` | Python-tool voor outreach-concepten. Minder relevant voor B2C — vooral nuttig voor zelfstandige-professionals tier. |
 | `marketing/` | Outreach-plan: Marktplaats, Google Business Profile, lokale Facebook-groepen, buurt-flyers. LinkedIn is **geparkeerd** — Emmanuel doet het bewust (nog) helemaal niet; niet in planning opnemen. |
 | `business/` | Algemene voorwaarden, factuur-template, kostprijs. Discovery-script en offerte-template zijn vooral relevant voor zelfstandige-professionals tier. |
 
 ## Diensten — vijf herkenbare categorieën
 
-Bij wijzigingen aan diensten **drie plekken synchroon houden**:
+Bij wijzigingen aan diensten **vier plekken synchroon houden**:
 
-1. `site/diensten/index.html` — diensten-grid (en `site/prijzen/index.html` voor tarieven)
-2. `leadgen/prompts/outreach.md` — system prompt voor Claude
-3. `business/kostprijs.md` — marge-analyse
+1. `site/diensten/index.html` — diensten-grid, en `site/prijzen/index.html` voor particuliere tarieven
+2. `site/zakelijk/index.html` — de vier zakelijke pakketten + losse klussen (excl. btw)
+3. `leadgen/prompts/outreach.md` — system prompt voor Claude
+4. `business/kostprijs.md` — marge-analyse
 
 | Dienst | Tarief | Voor wie |
 |---|---|---|
@@ -85,10 +86,26 @@ Plus optioneel: webapp-bouw zoals Total Tankstation (case study staat op `/werk/
 - ⚠️ **Werkgever en opleiding niet bij naam noemen in klantgerichte teksten** (aug 2026, op verzoek van Emmanuel). Op de site, in advertenties, op Marktplaats en in het Google Business Profile staat alleen "HBO ICT, Cybersecurity & Cloud" en "systeembeheerder (2e lijn)" — geen Livio, geen Saxion, geen Student aan Huis. Interne werkdocumenten mogen de feiten wél bevatten; `marketing/zzp-opdrachten.md` is een sollicitatiedocument en houdt de namen bewust.
 - Emmanuel woont in Enschede, zit in zijn **3e jaar** HBO ICT (Cybersecurity & Cloud, afstuderen 2028) en werkt als **2e-lijns systeembeheerder** (sinds mei 2026; daarvoor 1e-lijns helpdesk). Deed eerder IT-hulp aan huis (nov 2024–apr 2025) — sterk credibility-punt voor Spilwerk. Draait thuis een 3-node Proxmox-cluster. Bron voor deze feiten: emmanueltekle.nl (repo `E-mma9/E-mma9.github.io`, `content/about.md`) — let op: die about-pagina is van mei 2026 en zegt nog "second year"; per juli 2026 is dat 3e jaar (bevestigd door Emmanuel). Eerlijk over student-status op site — geen schande, juist credibility-boost.
 
+## Site-herschrijving + zakelijke pakketten (sept 2026)
+
+Op expliciet verzoek van Emmanuel is de site herschreven en zijn de **losse zakelijke prijzen omgebouwd tot vier pakketten** op een eigen `/zakelijk/`-pagina, voor bedrijven **tot ~15 medewerkers**.
+
+**Dit is géén terugkeer naar de MKB-consultantkoers.** De homepage blijft volledig particulier (dat was een bewuste keuze bij deze herschrijving, uit twee opties). Zakelijk is een aparte pagina met een verwijzing onderaan de homepage. De pakketten bevatten uitsluitend werk dat Emmanuel nu al doet en dat al in `business/kostprijs.md` stond — er is geen enkele nieuwe dienst bijgekomen.
+
+- **De vier pakketten:** Werkplek €185 · Back-up 3-2-1 met geteste restore €300 (featured, beste marge en beste verhaal) · Bestanden en NAS €195 · Spilwerk Zeker €45/€85 p/m. Daaronder losse klussen (mappen €170, printer €130, offboarden €115, halve dag €250) en de onderhoudscontracten (€160/4u, €300/8u). Zakelijke prijzen **excl. btw**, conform `business/algemene-voorwaarden.md`.
+- **`/zakelijk/` heeft een expliciete "Wat ik niet doe"-sectie**: geen 24/7 of storingsdienst, geen servermigraties, geen NIS2/ISO/pentests, geen websites of hardware-reparatie. Die sectie is het tegengif tegen scope-creep — niet weghalen om "commerciëler" te lijken.
+- **Homepage structuur:** hero met de twee echte differentiators groot (*werkt het niet = geen kosten*, *avond/weekend zonder toeslag*), 4 particuliere diensten, "zo gaat het" in 3 stappen, plaatsnamen-chips voor lokale SEO, FAQ met FAQPage-schema, dan pas de zakelijke verwijzing.
+- ⚠️ **Twee TODO's staan als HTML-commentaar in de code:**
+  1. **Foto** — `site/assets/emmanuel.jpg` (vierkant, min. 600×600) bestaat nog niet. Tot die er is, toont `.portrait` automatisch een groene cirkel met "ET" (fallback via `script.js`). Dit is het belangrijkste ontbrekende element op de site.
+  2. **Reviews** — de sectie "Wat klanten zeggen" staat uitgecommentarieerd op `index.html` klaar. **Nooit zelf quotes verzinnen**: nepreviews zijn verboden (Wet oneerlijke handelspraktijken) en Google schorst het profiel.
+- ⚠️ **Btw-beslissing staat open** (commentaar in `site/prijzen/index.html`). Particuliere prijzen moeten het totaalbedrag inclusief btw zijn. Nu staat er "dit zijn de bedragen die je betaalt". Zodra het btw-nummer binnen is: blijft €60 het klantbedrag (dan houdt hij €49,59 over) of wordt het €72,60? Dat is een prijsbeslissing, geen tekstwijziging.
+- `/privacy/` is nieuw en **feitelijk gecontroleerd** op wat de site echt doet: Formspree (VS, standaardcontractbepalingen), Gmail, GitHub Pages, GoatCounter zonder cookies. Verandert er iets aan formulieren of tracking, dan moet die pagina mee.
+
 ## Boeken / planning-widget (sept 2026)
-- **Route:** `/boeken/` (standalone) + `#boeken` anchor op homepage. Beiden gebruiken `data-booking-root` widget in `assets/booking.js`.
-- **Beschikbaarheid:** za/zo **08:00–19:00** + **woensdag** 08:00–19:00 on-site (60-min slots); elke dag 18:00–20:00 remote only. Weekdag is `CONFIG.weekdayOnSite` (default 3 = woensdag) + `CONFIG.weekdayLabel` — pas beide aan zodra Emmanuel's vrije dag bekend is (wijzigt ook `weekdayLabel` en `onsiteDays`).
-- **Opslag:** demo-boekingen in `localStorage` (`spilwerk_bookings`), geen backend. Submit = `mailto:spillwerk@gmail.com` (2 L) met alle velden + `.ics`-download + **Google Calendar link** (`https://calendar.google.com/calendar/render?action=TEMPLATE`).
+- **Route:** `/boeken/` (standalone). Gebruikt de `data-booking-root` widget in `assets/booking.js`.
+- **Beschikbaarheid** (sept 2026 conservatief gezet): **za/zo 08:00–19:00** aan huis, **ma t/m vr 17:00–19:00** aan huis, en **elke dag 18:00–20:00** op afstand. Staat in het `CONFIG`-blok bovenaan `booking.js` tussen "▼ AANPASSEN ▼"-markers. Eerder stonden wo en do als hele dagen ingesteld (~50 u/wk beschikbaar) — niet waar te maken naast een stage van 40 u/wk. Krijgt Emmanuel een vaste vrije dag, zet die dan in `onsiteDays` **en** pas de tekst op `boeken/index.html` aan.
+- **Opslag:** geen backend en geen `localStorage`. Submit gaat via **Formspree** (`mbgjaydn`, dezelfde form-ID als de quickscan) met een Ajax-fetch, dus zonder mail-client. Daarna `.ics`-download + **Google Calendar link** + een "toch via mail"-terugvaloptie.
+- **Slots worden niet gereserveerd** — de widget kent geen bezette tijden, dus twee mensen kunnen hetzelfde uur kiezen. Daarom staat er expliciet op de pagina dat het een *aanvraag* is die binnen 1 werkdag wordt bevestigd. Verander die tekst niet zonder ook echte agendachecking te bouwen.
 - **Styling:** Manrope, crème #FBF6EE / groen #4A7C59 / oranje #E8865B, via `style.css` booking-sectie. Kalender + slot-grid, responsive.
 
 ## Werkwijze in deze repo
@@ -100,7 +117,7 @@ Plus optioneel: webapp-bouw zoals Total Tankstation (case study staat op `/werk/
 ## Wat NIET doen zonder vraag
 
 - Geen pakketten / diensten toevoegen die hij niet expliciet kan leveren (eerder fout: NIS2, M365-migraties, AI-werksessie, koppelingen — allemaal te ambitieus voor zijn niveau)
-- Geen B2B / enterprise-koers voorstellen (dat pad is bewust losgelaten)
+- Geen B2B / enterprise-koers voorstellen (dat pad is bewust losgelaten). **Let op de nuance:** `/zakelijk/` met vier pakketten voor bedrijven tot ~15 medewerkers is er in sept 2026 bewust en op expliciet verzoek bij gekomen — dat is dus geen overshoot en mag niet teruggedraaid worden. Wat nog steeds niet mag: de homepage of de positionering richting MKB-consultancy duwen, pakketten verzinnen die hij niet kan leveren, of de "Wat ik niet doe"-secties weghalen.
 - Geen logo / branding-assets genereren (groen rondje + naam is genoeg)
 - Geen Google Analytics of ander cookie-/profileringsgebaseerd tracking toevoegen. **GoatCounter staat wél op de site** (privacyvriendelijk, geen cookies) — sinds juli 2026, op verzoek van Emmanuel; niet verwijderen. Site-code: `spilwerk` (aan te maken/aangemaakt op goatcounter.com).
 - Geen npm/build-tooling toevoegen aan `site/`

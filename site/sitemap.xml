@@ -11,6 +11,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://spilwerk.nl/zakelijk/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://spilwerk.nl/prijzen/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -18,7 +23,7 @@
   <url>
     <loc>https://spilwerk.nl/over/</loc>
     <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://spilwerk.nl/boeken/</loc>
@@ -28,17 +33,17 @@
   <url>
     <loc>https://spilwerk.nl/afspraak/</loc>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://spilwerk.nl/quickscan/</loc>
+    <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://spilwerk.nl/werk/tankstation.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://spilwerk.nl/blog/wifi-hulp-twente/</loc>
+    <loc>https://spilwerk.nl/blog/</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://spilwerk.nl/blog/computer-traag-enschede/</loc>
@@ -46,8 +51,18 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://spilwerk.nl/quickscan/</loc>
+    <loc>https://spilwerk.nl/blog/wifi-hulp-twente/</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://spilwerk.nl/werk/tankstation.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://spilwerk.nl/privacy/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
