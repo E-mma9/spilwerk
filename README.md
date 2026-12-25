@@ -1,82 +1,106 @@
-# Spilwerk
+# Spilwerk · Tender Intelligence
 
-> *Vriendelijke IT-hulp aan huis voor heel Overijssel.*
+Overdrachtsdocument voor deze repository. Lees dit eerst als je het project overneemt, zonder eerdere chatgeschiedenis.
 
-Dit is de werkmap voor **Spilwerk**, de handelsnaam waaronder Emmanuel Tekle als ZZP'er laagdrempelige IT-hulp levert aan particulieren en zelfstandige professionals in heel Overijssel.
+Actuele productregels staan hier en in [`AGENTS.md`](./AGENTS.md). Oudere mappen in de root (`CLAUDE.md`, `business/`, `marketing/`, `leadgen/`, `templates/`, `seo/`, `inbox/`, `verkenning-mkb-2026-09/`) horen bij een **eerdere** positionering. Gebruik die niet als bron voor het huidige aanbod of de live site.
 
-```
-spilwerk/
-├── site/         # Statische marketing-site (HTML/CSS/JS, geen build-step)
-├── leadgen/      # Python-tool die per lead een persoonlijk concept-mail schrijft
-├── marketing/    # 30-dagen-plan, kanalen, LinkedIn-posts en outreach-templates
-├── business/     # Sales-to-payment cyclus: discovery, offerte, AV, factuur, kostprijs
-├── offertes/     # Per-klant offertes (uit git, blijft lokaal)
-├── boekhouding/  # Verstuurde facturen + bewijsstukken (uit git, blijft lokaal)
-└── CLAUDE.md     # Project-context voor Claude Code-sessies
-```
+## Wat is Spilwerk · Tender Intelligence?
 
-## Waarom Spilwerk en niet emmanueltekle.nl?
+**Spilwerk · Tender Intelligence** is een persoonlijke wekelijkse Bid/No-Bid voorselectie van Nederlandse overheidsaanbestedingen (via TenderNed) voor zelfstandige MKB-installatiebedrijven in:
 
-`emmanueltekle.nl` is je portfolio — het laat zien wie je bent als techneut. **Spilwerk** is je *bedrijf* — een ding dat klanten kunnen huren, factureren, en aanbevelen. Twee verschillende lezers, twee sites. De portfolio mag rommelig en persoonlijk zijn ("kijk wat ik heb gemaakt"); een bedrijfssite moet één duidelijke vraag beantwoorden: "wat koop ik, voor hoeveel, en waarom werkt dat."
+- E-techniek
+- W-techniek
+- klimaat / HVAC
+- brandmeld / beveiliging
 
-## De brand
+**Waardepropositie:** elke maandagochtend een kort, beslisgericht rapport op bedrijfsprofiel. Per relevante tender staat het label **Inschrijven**, **Controleren** of **Overslaan**. Directie en calculatie hoeven daardoor geen uren te besteden aan kansloze of niet-passende bestekken.
 
-- **Naam** Spilwerk — "spil" = pivot/as, "werk" = werk/handwerk. De spil is wat alles bij elkaar houdt; weghalen ervan en het apparaat valt uiteen. Past bij positionering: "wij zijn de spil onder jouw IT."
-- **Toon** Direct Nederlands MKB. Geen tech-bro. Geen marketing-spraak.
-- **Visueel** Editorial-industrial. Warm paper-kleur, oxide-rood accent, Fraunces serif-display, Bricolage Grotesque body. Genummerde secties (01–04). Een traag draaiend mechanisch spil-element op de homepage.
-- **Domein-suggestie** `spilwerk.nl` (€8/jaar bij TransIP / Mijndomein). Check beschikbaarheid voor je naar drukker gaat.
+De live site noemt dit: *de externe aanbestedingsanalist voor MKB-installatiebedrijven*.
 
-## Site deployen (3 opties — kies één)
+## Positionering & Tarief (vastgesteld dec 2026)
 
-De site is statische HTML+CSS+JS. Geen build, geen npm install, geen framework. Alle drie deze opties zijn gratis tot ~€8/jaar.
+| Onderdeel | Afspraak |
+|---|---|
+| Product | **Spilwerk Pro** |
+| Prijs | **€99 per maand excl. btw** |
+| Opzeggen | Maandelijks opzegbaar |
+| Instap | Eerste proefrapport op eigen bedrijfsprofiel is **gratis en vrijblijvend** |
+| Buiten het abonnement | Schrijven en indienen van inschrijvingen. Dit is zuivere voorselectie en geschiktheidscheck. |
 
-### Optie A — Cloudflare Pages (mijn aanbeveling)
-1. Push deze map als git-repo naar GitHub.
-2. Op `dash.cloudflare.com` → Pages → Connect to Git → kies repo, root = `site/`.
-3. Voeg domein `spilwerk.nl` toe in Cloudflare DNS (gratis SSL, gratis CDN).
-4. Deploy is automatisch bij elke git-push.
+**Geparkeerde zijsporen** (niet bouwen, niet op de site zetten, niet verkopen):
 
-### Optie B — GitHub Pages
-1. Push deze map als git-repo. Settings → Pages → branch `main`, folder `/site`.
-2. CNAME-record `spilwerk.nl` → `<username>.github.io` bij je domeinregistrar.
-3. Werkt, maar trager dan Cloudflare en geen edge-cache.
+- Batterij Calculator
+- Omgevingsvergunningen-leadfeed
 
-### Optie C — Netlify drag-and-drop
-1. Open `app.netlify.com`, sleep de `site/` map naar de upload-zone.
-2. Domein toevoegen in Netlify, DNS bij registrar.
+Die blijven geparkeerd totdat de eerste betalende Tender Intelligence-klanten zijn gevalideerd.
 
-**Voor alle opties:** `site/` is zelfstandig — alle paden zijn relatief, geen externe build nodig.
+Toon naar klanten: Nederlands B2B, direct en feitelijk, zonder AI-buzzwords. De live site spreekt bezoekers aan met **u**.
 
-## Leadgen — eerste echte klanten
+## Website & Hosting (`site/`)
 
-Lees `leadgen/README.md`. Workflow:
+- Statische site, gehost via GitHub Pages op [https://spilwerk.nl](https://spilwerk.nl) (custom domain + Enforce HTTPS).
+- [`.github/workflows/pages.yml`](./.github/workflows/pages.yml) publiceert automatisch de map `site/` bij elke push naar `main`. Wijzig dit workflow-bestand niet zonder expliciete vraag.
+- Geen build-step. HTML met inline CSS.
 
-1. Vul `leadgen/seed_leads.csv` met 20–30 MKB-bedrijven uit jouw regio.
-2. Run `python leadgen.py` — krijgt per bedrijf een fit-score + concept-mail.
-3. **Jij** kiest 5–10, past aan, stuurt handmatig.
+Bestanden in `site/`:
 
-Het script gebruikt Claude Sonnet 4.6 met prompt caching → een lead kost <€0.02 in API-credits.
+| Bestand | Rol |
+|---|---|
+| `index.html` | Enkele landingspagina. Kleuren: donkerblauw `#0F172A`, accent `#0D9488`, lichtgrijs `#F8FAFC`. |
+| `privacy.html` | Privacyverklaring |
+| `CNAME` | `spilwerk.nl` plus afsluitende newline. Nodig voor het custom domain. |
+| `robots.txt` | Crawlers + sitemap-verwijzing |
+| `sitemap.xml` | Publieke URL’s: `/` en `/privacy.html` |
 
-## Volgende stappen — lees deze
+Contact op de site:
 
-In volgorde van prioriteit:
+- Emmanuel Tekle
+- `emmanueltekle@gmail.com`
+- `06-87433537`
 
-1. **Domein registreren** — `spilwerk.nl`. €8/jaar. Doe dit *vandaag*, voor iemand anders het pakt.
-2. **Site online zetten** — kies optie A hierboven. 30 minuten werk.
-3. ~~**Telefoon- / WhatsApp-nummer instellen**~~ — ✅ gedaan: 06-87433537 staat in `site/assets/script.js` en de contact-sectie.
-4. **Marketing-plan lezen** in [`marketing/README.md`](./marketing/README.md) en het 30-dagen-plan volgen. Eerst klant binnen 30–60 dagen is realistisch.
-5. ~~**LinkedIn-profiel updaten**~~ — ⏸️ geparkeerd: Emmanuel doet LinkedIn bewust nog niet. Templates staan klaar in [`marketing/linkedin.md`](./marketing/linkedin.md) voor later.
-6. **Claude Code instellingen** doorlopen in [`marketing/claude-settings.md`](./marketing/claude-settings.md) — vooral `/fewer-permission-prompts` direct draaien.
-7. **KvK-inschrijving** — pas wanneer je een eerste betalende klant in zicht hebt. Niet eerder (verbrandt anders je startersaftrek-jaren).
-8. **Leadgen draaien** — eerste 10 leads, 1 uur tijd, kies de 5 beste, stuur deze week persoonlijk een mail.
-9. **DevSecOps-projecten afmaken** (jouw eigen TODO) — daarna kunnen die ook als case study erbij.
+Houd `site/` schoon en zelfstandig. Voeg geen nep-reviews, nep-klantlogo’s, ongeverifieerde claims of geparkeerde zijprojecten toe.
 
-## Wat dit *niet* is
+## Kwaliteitsregels voor Bid/No-Bid rapporten
 
-- Geen vervanging voor `emmanueltekle.nl`. Houd die. Twee sites, twee doelen.
-- Geen ZZP-juridisch advies. Praat met een MKB-accountant voor btw-status (KOR ja/nee), AOV, beroepsaansprakelijkheid.
-- Geen garantie op klanten. Outreach werkt op herhaling: 50 mailtjes → 2–5 gesprekken → 1 klant. Niet leuker te maken, wel realistisch.
+Deze regels gelden voor elk proefrapport, pilot-rapport en later wekelijks klantrapport.
 
----
+1. **Alleen echte, openstaande tenders.** Gebruik uitsluitend verifieerbare, actuele openstaande TenderNed-publicaties. Nooit verlopen of verzonnen tenders.
+2. **Zelfstandigheids-/overnamecheck.** Controleer of het doelbedrijf zelfstandig MKB is. Benader geen dochterbedrijven van grote installatieconcerns als “zelfstandig MKB”.
+3. **Harde knock-outs eerst.** Controleer in de aanbestedingsdocumenten altijd:
+   - certificeringen: VCA\*\*, ISO 9001/14001, NEN 3140, InstallQ, BRL
+   - verplichte 24/7-responstijden (bijvoorbeeld ≤2 uur of ≤0,5 uur)
+   - regio / locaties / aanrijtijd
+4. **Geen verzonnen scores.** Als opdrachtwaarde of gunningscriteria onbekend zijn, verzin geen score zoals 60/100. Schrijf expliciet: **Onbekend / niet vermeld in publicatie**.
+5. **Externe platforms eerlijk markeren.** Zitten documenten achter Mercell of een ander platform zonder openbaar bestek, markeer dat als: **Documentatie via Mercell — eerst opvragen/controleren**.
+6. **NVI / vragen-deadline.** Neem de Nota van Inlichtingen- of vragen-deadline altijd op wanneer die bekend is. Vermeld ook de inschrijfdeadline.
 
-© 2026 Emmanuel Tekle. Spilwerk is een handelsnaam in voorbereiding.
+Harde eisen gaan altijd vóór een samenvattende score. Staat informatie niet openbaar, label de tender als **Controleren** in plaats van een aanname te doen.
+
+## Huidige status (25 december 2026)
+
+- [https://spilwerk.nl](https://spilwerk.nl) is live op GitHub Pages met HTTPS.
+- De eerste 5 pilot-outreachmails plus gepersonaliseerde Bid/No-Bid rapporten van 3 pagina’s zijn voorbereid en gepland voor **maandag 28 december 2026 om 08:30 CET**.
+- Prospectnamen, e-mailadressen van leads en concept-ID’s horen **niet** in deze publieke repository.
+
+## Volgende stappen
+
+Na de eerste pilotreacties:
+
+1. Wekelijkse TenderNed-inname en PDF-generatie automatiseren.
+2. Zo nodig een licht intake-/onboardingformulier toevoegen.
+3. Het rapportformaat bijstellen op basis van de eerste klantreacties.
+
+## Privacy van deze repository
+
+Deze repository is **publiek**. Commit nooit:
+
+- prospectlijsten of bedrijfsnamen van leads
+- persoonlijke e-mailadressen van leads
+- API-sleutels, tokens of andere secrets
+- Gmail-concept-ID’s of andere mailbox-metadata
+
+Klant- en offertedata blijft lokaal (`offertes/`, `boekhouding/` staan in `.gitignore`).
+
+## Voor AI-agents
+
+Lees [`AGENTS.md`](./AGENTS.md) voordat je iets wijzigt.
