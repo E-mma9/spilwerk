@@ -1,0 +1,2 @@
+reportlab>=4.4.10,<5
+tzdata; sys_platform == "win32"

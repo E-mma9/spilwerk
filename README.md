@@ -90,6 +90,9 @@ Na de eerste pilotreacties:
 2. Zo nodig een licht intake-/onboardingformulier toevoegen.
 3. Het rapportformaat bijstellen op basis van de eerste klantreacties.
 
+Er is een [lokale proefversie voor de wekelijkse inname en de PDF](tenderweek/README.md).
+De analist controleert de documenten en het bedrijfsprofiel. Er draait geen automatische verzending.
+
 ## Privacy van deze repository
 
 Deze repository is **publiek**. Commit nooit:
