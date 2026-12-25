@@ -2,7 +2,7 @@
 
 Lees dit bestand **vóór** prospecting, outreach of het maken van Bid/No-Bid-rapporten. Gebruik het om nieuwe prospects te kwalificeren en om rapporten op het bedrijfsprofiel af te stemmen.
 
-Deze repository is **publiek**. Bedrijfsnamen, plaats/regio, discipline en een algemeen openbaar profiel mogen hier staan. E-mailadressen, contactpersonen, straatadressen, telefoonnummers van prospects, Gmail-concept-ID’s en privé-outreachcorrespondentie horen hier **nooit**.
+Deze repository is **publiek**. Bewaar prospectlijsten, bedrijfsnamen en profielen van leads, contactgegevens en correspondentie uitsluitend in een privéomgeving buiten Git.
 
 ## Doelgroep
 
@@ -10,7 +10,7 @@ Deze repository is **publiek**. Bedrijfsnamen, plaats/regio, discipline en een a
 - **Disciplines:** Elektrotechniek (E), Werktuigbouwkunde / klimaat / HVAC / koeltechniek (W), totaalinstallateurs (E+W), of aangrenzend (brandmeld/beveiliging/duurzame energie) met aantoonbare utiliteits- of overheidservaring.
 - **Omvang & structuur:** Zelfstandige onderneming (vaak familiebedrijf of eigen B.V., indicatief ~5–150 medewerkers) zonder eigen fulltime tendermanager of grote bid-afdeling.
 - **Beslissers:** Directie / eigenaar, bedrijfsleider of hoofd calculatie / werkvoorbereiding.
-- **Pijn:** Handmatig TenderNed en platforms zoals Mercell bijhouden kost uren per week; kansrijke regionale opdrachten worden gemist of er gaat kostbare calculatietijd verloren aan bestekken met harde knock-outs (verplichte certificeringen, 24/7-responstijden, te grote omvang).
+- **Te toetsen behoefte** — Hoeveel tijd kost het om de stukken te lezen en welke harde eisen maken dat de calculator alsnog afhaakt? Vraag naar het laatste concrete voorbeeld.
 - **Regio-focus (fase 1):** Primair Oost- en Midden-Nederland (Overijssel, Gelderland, Utrecht, Flevoland) en uitbreidbaar naar heel Nederland zodra de eerste pilotklanten staan.
 
 ## Kwalificatie- & Afvalcriteria (Disqualifiers)
@@ -19,9 +19,7 @@ Gebruik deze checks in deze volgorde. Een afvalcriterium gaat altijd vóór een 
 
 ### 1. Geen grote concerns of overgenomen bedrijven
 
-Altijd een openbare zelfstandigheids-/overnamecheck uitvoeren. Bedrijven die zijn overgenomen door grote installatieconcerns of PE-groepen (zoals Equans, Unica, BAM, Strukton, SPIE, Hoppenbrouwers, Ulectric-groep, etc.) vallen af als “zelfstandig MKB”.
-
-Praktijkvoorbeeld uit pilotselectie: een eerder geselecteerd bedrijf viel af na overnamecheck omdat het onderdeel bleek van de Ulectric-groep.
+Altijd een openbare zelfstandigheids-/overnamecheck uitvoeren. Bedrijven die zijn overgenomen door grote installatieconcerns of PE-groepen vallen af als “zelfstandig MKB”.
 
 ### 2. Geen pure particuliere eenpitters
 
@@ -35,18 +33,8 @@ Ontbrekende vermelding op de website = expliciet als **“niet gevonden op websi
 
 Gebruik dit profiel daarna bij Bid/No-Bid-rapporten: harde knock-outs in het bestek (certificeringen, 24/7-responstijden, regio/aanrijtijd, omvang) gaan altijd vóór een samenvattende score. Staat een eis of certificaat niet openbaar, label de tender als **Controleren**.
 
-## Huidige pilotselectie (cohort 1 — dec 2026, gepland voor verzending ma 28 dec 2026)
+## Eerste pilot
 
-Dit zijn de eerste 5 geselecteerde pilotbedrijven. Het zijn **nog geen betalende klanten**. Het eerste proefrapport op het eigen bedrijfsprofiel is **gratis en vrijblijvend**.
+Voor de eerste ronde zijn vijf bedrijven geselecteerd. Het eerste proefrapport op eigen bedrijfsprofiel is gratis en vrijblijvend. Een selectie voor de pilot betekent nog geen interesse of betaalde deelname.
 
-E-mailadressen en contactpersonen blijven bewust buiten deze publieke repo. Onderstaande gegevens zijn bedrijfsnaam, plaats/regio, discipline en een algemeen openbaar profiel.
-
-| # | Bedrijf | Plaats / regio | Discipline | Algemeen profiel |
-|---|---|---|---|---|
-| 1 | **Mulder Installatietechniek** | Deventer (Oost-Nederland) | E+W (totaalinstallateur utiliteit & vastgoed) | Zelfstandig familiebedrijf (InstalCenter-franchisevestiging); InstallQ, BRL 6000, VCA*; 24/7 storingsdienst voor contractklanten. |
-| 2 | **Installatiebedrijf Van der Kuip B.V.** | Zutphen (Stedendriehoek) | E+W (totaalinstallateur o.a. gemeenten & utiliteit) | Zelfstandig familiebedrijf; storingsdienst aanwezig (buiten werktijd bestaande klanten); certificeringen niet vermeld op website. |
-| 3 | **EDU Elektrotechniek B.V.** | Geldermalsen (Betuwe / landelijk) | E (elektrotechniek, utiliteitsbouw, zonnepanelen, batterijopslag, laadstations) | Zelfstandige B.V.; InstallQ erkend E-installateur; storingsdienst zonder 24/7-vermelding. |
-| 4 | **Witteveen Installatietechniek Utrecht B.V.** | De Meern / Utrecht (Randstad e.o.) | W (klimaatbeheersing, luchtbehandeling/WTW, zakelijke markt & utiliteit) | Zelfstandig familiebedrijf; certificeringen en 24/7-storingsdienst niet vermeld op website. |
-| 5 | **E&S Installatietechniek** | Wesepe (Overijssel, Gelderland, Flevoland) | W (airco/koeltechniek, cv, warmtepompen, nieuwbouw & utiliteitsbouw) | Zelfstandige B.V.; STEK-certificaat; 24/7-storingsdienst niet vermeld op website. |
-
-Bij rapporten voor deze cohort: ontbrekende websitevermeldingen blijven **niet gevonden op website, navragen**. Neem geen certificering of 24/7-dienst aan die hierboven niet staat.
+Noteer per gesprek buiten deze repository welke opdracht het bedrijf dankzij het rapport anders beoordeelde, hoeveel tijd dat scheelde en of het bedrijf voor €99 per maand excl. btw doorgaat.
