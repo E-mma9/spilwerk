@@ -2,7 +2,7 @@
 
 Overdrachtsdocument voor deze repository. Lees dit eerst als je het project overneemt, zonder eerdere chatgeschiedenis.
 
-Actuele productregels staan hier en in [`AGENTS.md`](./AGENTS.md). Oudere mappen in de root (`CLAUDE.md`, `business/`, `marketing/`, `leadgen/`, `templates/`, `seo/`, `inbox/`, `verkenning-mkb-2026-09/`) horen bij een **eerdere** positionering. Gebruik die niet als bron voor het huidige aanbod of de live site.
+Actuele productregels staan hier, in [`AGENTS.md`](./AGENTS.md) en in [`ICP.md`](./ICP.md). Oudere mappen in de root (`CLAUDE.md`, `business/`, `marketing/`, `leadgen/`, `templates/`, `seo/`, `inbox/`, `verkenning-mkb-2026-09/`) horen bij een **eerdere** positionering. Gebruik die niet als bron voor het huidige aanbod of de live site.
 
 ## Wat is Spilwerk · Tender Intelligence?
 
@@ -35,6 +35,16 @@ De live site noemt dit: *de externe aanbestedingsanalist voor MKB-installatiebed
 Die blijven geparkeerd totdat de eerste betalende Tender Intelligence-klanten zijn gevalideerd.
 
 Toon naar klanten: Nederlands B2B, direct en feitelijk, zonder AI-buzzwords. De live site spreekt bezoekers aan met **u**.
+
+## Doelgroep (ICP) & Pilot
+
+Volledige kwalificatie- en afvalregels staan in [`ICP.md`](./ICP.md). Lees dat bestand vóór prospecting, outreach of Bid/No-Bid-rapporten.
+
+**Ideaal klantprofiel:** zelfstandige Nederlandse MKB-installatiebedrijven in de zakelijke markt / utiliteitsbouw. Disciplines: E, W (werktuigbouw / klimaat / HVAC / koeltechniek), totaalinstallateurs (E+W), of aangrenzend (brandmeld / beveiliging / duurzame energie) met utiliteits- of overheidservaring. Indicatief ~5–150 medewerkers, zonder eigen fulltime tendermanager. Beslissers: directie / eigenaar, bedrijfsleider of hoofd calculatie / werkvoorbereiding. Fase 1: primair Oost- en Midden-Nederland (Overijssel, Gelderland, Utrecht, Flevoland).
+
+**Afvalcriteria (kort):** geen dochters van grote installatieconcerns of PE-groepen (altijd een openbare overnamecheck); geen pure particuliere eenpitters; certificeringen en 24/7-storingsdienst alleen overnemen als ze openbaar vermeld staan, anders markeren als “niet gevonden op website, navragen”.
+
+**Pilot cohort 1 (dec 2026):** vijf geselecteerde bedrijven, nog geen betalende klanten. Het eerste proefrapport is gratis en vrijblijvend. Verzending van de eerste outreach plus 3-pagina Bid/No-Bid-rapporten is gepland voor **maandag 28 december 2026 om 08:30 CET**. Bedrijfsnamen, plaats/regio, discipline en algemeen profiel staan in [`ICP.md`](./ICP.md). E-mailadressen en contactpersonen blijven buiten deze publieke repo.
 
 ## Website & Hosting (`site/`)
 
@@ -80,7 +90,7 @@ Harde eisen gaan altijd vóór een samenvattende score. Staat informatie niet op
 
 - [https://spilwerk.nl](https://spilwerk.nl) is live op GitHub Pages met HTTPS.
 - De eerste 5 pilot-outreachmails plus gepersonaliseerde Bid/No-Bid rapporten van 3 pagina’s zijn voorbereid en gepland voor **maandag 28 december 2026 om 08:30 CET**.
-- Prospectnamen, e-mailadressen van leads en concept-ID’s horen **niet** in deze publieke repository.
+- De vijf pilotbedrijven (naam, plaats/regio, discipline, algemeen profiel) staan in [`ICP.md`](./ICP.md). E-mailadressen van leads, contactpersonen, straatadressen, telefoonnummers van prospects en concept-ID’s horen **niet** in deze publieke repository.
 
 ## Volgende stappen
 
@@ -92,15 +102,17 @@ Na de eerste pilotreacties:
 
 ## Privacy van deze repository
 
-Deze repository is **publiek**. Commit nooit:
+Deze repository is **publiek**. Het ICP en de pilotbedrijfsnamen/profielen (zoals in [`ICP.md`](./ICP.md)) mogen hier staan. Commit nooit:
 
-- prospectlijsten of bedrijfsnamen van leads
-- persoonlijke e-mailadressen van leads
+- e-mailadressen van prospects of pilotbedrijven
+- persoonlijke namen van contactpersonen, directeuren of medewerkers van prospects
+- straatadressen of telefoonnummers van prospects
 - API-sleutels, tokens of andere secrets
 - Gmail-concept-ID’s of andere mailbox-metadata
+- privé-outreachcorrespondentie
 
 Klant- en offertedata blijft lokaal (`offertes/`, `boekhouding/` staan in `.gitignore`).
 
 ## Voor AI-agents
 
-Lees [`AGENTS.md`](./AGENTS.md) voordat je iets wijzigt.
+Lees [`AGENTS.md`](./AGENTS.md) en [`ICP.md`](./ICP.md) voordat je iets wijzigt. Gebruik `ICP.md` vóór prospecting, outreach of Bid/No-Bid-rapporten.

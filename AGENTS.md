@@ -1,6 +1,6 @@
 # AGENTS.md — Spilwerk · Tender Intelligence
 
-Instructions for any AI coding agent or assistant working in this repository. Read this file and [`README.md`](./README.md) before changing anything. Do not rely on prior chat context.
+Instructions for any AI coding agent or assistant working in this repository. Read this file, [`README.md`](./README.md), and [`ICP.md`](./ICP.md) before changing anything. Do not rely on prior chat context. Read `ICP.md` before prospecting, outreach, or Bid/No-Bid report generation.
 
 ## What this repo is now
 
@@ -8,7 +8,7 @@ Instructions for any AI coding agent or assistant working in this repository. Re
 
 The live product site is `https://spilwerk.nl`. Owner/operator: Emmanuel Tekle.
 
-`CLAUDE.md` and folders such as `business/`, `marketing/`, `leadgen/`, `templates/`, `seo/`, `inbox/`, and `verkenning-mkb-2026-09/` describe an **older** positioning. Treat them as historical leftovers. Current product, pricing, site, and report rules live in this file and `README.md`.
+`CLAUDE.md` and folders such as `business/`, `marketing/`, `leadgen/`, `templates/`, `seo/`, `inbox/`, and `verkenning-mkb-2026-09/` describe an **older** positioning. Treat them as historical leftovers. Current product, pricing, site, ICP, and report rules live in this file, `README.md`, and `ICP.md`.
 
 ## Repo layout
 
@@ -23,6 +23,7 @@ The live product site is `https://spilwerk.nl`. Owner/operator: Emmanuel Tekle.
 | `.github/workflows/pages.yml` | Deploys `site/` on push to `main`. Do not break or casually edit this file. |
 | `README.md` | Dutch product and business overview. |
 | `AGENTS.md` | This file. |
+| `ICP.md` | Ideal Customer Profile, qualification/disqualification rules, and the current 5 pilot companies (names, city/region, discipline, general profile only). Read this before prospecting, outreach, or Bid/No-Bid report generation. |
 
 A leftover root `CNAME` exists and is **not** the Pages source of truth. The published custom-domain file is `site/CNAME`.
 
@@ -82,11 +83,15 @@ Advice labels:
 
 This repository is **public**.
 
+The public repo may list the ICP and pilot company names/profiles (as in `ICP.md`): company name, city/region, discipline, and general public profile only.
+
 Never commit:
 
-- prospect lists or lead company names
-- personal email addresses of leads
+- prospect or pilot-company email addresses
+- personal names of contacts, directors, or employees of prospects
+- street addresses or phone numbers of prospects
 - Gmail draft IDs or other mailbox metadata
+- private outreach correspondence
 - API keys, tokens, passwords, or other secrets
 - confidential third-party or customer files
 
@@ -98,7 +103,8 @@ Do not mention unrelated employers or confidential third-party projects in repo 
 
 - `https://spilwerk.nl` is live on GitHub Pages with HTTPS.
 - The first 5 pilot outreach emails and personalized 3-page PDF Bid/No-Bid reports are prepared and scheduled for **Monday 28 December 2026 at 08:30 CET**.
-- Those prospect identities are intentionally **not** stored in this public repo.
+- The five pilot companies (name, city/region, discipline, general profile) are listed in [`ICP.md`](./ICP.md). They are not yet paying customers; the first trial report is free and without obligation.
+- Prospect email addresses, personal contact names, street addresses, phone numbers, Gmail draft IDs, and private outreach correspondence are intentionally **not** stored in this public repo.
 
 ## Next priorities
 
