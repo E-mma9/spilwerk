@@ -2,7 +2,7 @@
 
 Overdrachtsdocument voor deze repository. Lees dit eerst als je het project overneemt, zonder eerdere chatgeschiedenis.
 
-Actuele productregels staan hier en in [`AGENTS.md`](./AGENTS.md). Oudere mappen in de root (`CLAUDE.md`, `business/`, `marketing/`, `leadgen/`, `templates/`, `seo/`, `inbox/`, `verkenning-mkb-2026-09/`) horen bij een **eerdere** positionering. Gebruik die niet als bron voor het huidige aanbod of de live site.
+Actuele productregels staan hier, in [`AGENTS.md`](./AGENTS.md) en in [`ICP.md`](./ICP.md). Oudere mappen in de root (`CLAUDE.md`, `business/`, `marketing/`, `leadgen/`, `templates/`, `seo/`, `inbox/`, `verkenning-mkb-2026-09/`) horen bij een **eerdere** positionering. Gebruik die niet als bron voor het huidige aanbod of de live site.
 
 ## Wat is Spilwerk · Tender Intelligence?
 
@@ -35,6 +35,18 @@ De live site noemt dit: *de externe aanbestedingsanalist voor MKB-installatiebed
 Die blijven geparkeerd totdat de eerste betalende Tender Intelligence-klanten zijn gevalideerd.
 
 Toon naar klanten: Nederlands B2B, direct en feitelijk, zonder AI-buzzwords. De live site spreekt bezoekers aan met **u**.
+
+## Doelgroep en pilot
+
+Volledige kwalificatie- en afvalregels staan in [`ICP.md`](./ICP.md). Lees dat bestand vóór prospecting, outreach of Bid/No-Bid-rapporten.
+
+**Ideaal klantprofiel:** zelfstandige Nederlandse MKB-installatiebedrijven in de zakelijke markt / utiliteitsbouw. Disciplines: E, W (werktuigbouw / klimaat / HVAC / koeltechniek), totaalinstallateurs (E+W), of aangrenzend (brandmeld / beveiliging / duurzame energie) met utiliteits- of overheidservaring. Indicatief ~5–150 medewerkers, zonder eigen fulltime tendermanager. Beslissers: directie / eigenaar, bedrijfsleider of hoofd calculatie / werkvoorbereiding. Fase 1: primair Oost- en Midden-Nederland (Overijssel, Gelderland, Utrecht, Flevoland).
+
+**Afvalcriteria (kort):** geen dochters van grote installatieconcerns of PE-groepen (altijd een openbare overnamecheck); geen pure particuliere eenpitters; certificeringen en 24/7-storingsdienst alleen overnemen als ze openbaar vermeld staan, anders markeren als “niet gevonden op website, navragen”.
+
+**Pilot van december 2026**
+
+Vijf bedrijven zijn geselecteerd voor een vrijblijvende proef. Deelname en betaalbereidheid zijn nog niet bevestigd. Individuele profielen en de verzendlijst blijven buiten de openbare repository.
 
 ## Website & Hosting (`site/`)
 
@@ -103,4 +115,4 @@ Klant- en offertedata blijft lokaal (`offertes/`, `boekhouding/` staan in `.giti
 
 ## Voor AI-agents
 
-Lees [`AGENTS.md`](./AGENTS.md) voordat je iets wijzigt.
+Lees [`AGENTS.md`](./AGENTS.md) en [`ICP.md`](./ICP.md) voordat je iets wijzigt.
