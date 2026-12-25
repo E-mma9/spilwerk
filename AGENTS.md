@@ -1,6 +1,6 @@
 # AGENTS.md — Spilwerk · Tender Intelligence
 
-Instructions for any AI coding agent or assistant working in this repository. Read this file and [`README.md`](./README.md) before changing anything. Do not rely on prior chat context.
+Instructions for any AI coding agent or assistant working in this repository. Read this file, [`README.md`](./README.md), and [`ICP.md`](./ICP.md) before changing anything. Do not rely on prior chat context. Read `ICP.md` before prospecting, outreach, or Bid/No-Bid report generation.
 
 ## What this repo is now
 
@@ -8,7 +8,7 @@ Instructions for any AI coding agent or assistant working in this repository. Re
 
 The live product site is `https://spilwerk.nl`. Owner/operator: Emmanuel Tekle.
 
-`CLAUDE.md` and folders such as `business/`, `marketing/`, `leadgen/`, `templates/`, `seo/`, `inbox/`, and `verkenning-mkb-2026-09/` describe an **older** positioning. Treat them as historical leftovers. Current product, pricing, site, and report rules live in this file and `README.md`.
+`CLAUDE.md` and folders such as `business/`, `marketing/`, `leadgen/`, `templates/`, `seo/`, `inbox/`, and `verkenning-mkb-2026-09/` describe an **older** positioning. Treat them as historical leftovers. Current product, pricing, site, ICP, and report rules live in this file, `README.md`, and `ICP.md`.
 
 ## Repo layout
 
@@ -23,6 +23,7 @@ The live product site is `https://spilwerk.nl`. Owner/operator: Emmanuel Tekle.
 | `.github/workflows/pages.yml` | Deploys `site/` on push to `main`. Do not break or casually edit this file. |
 | `README.md` | Dutch product and business overview. |
 | `AGENTS.md` | This file. |
+| `ICP.md` | Target market and qualification criteria. Keep all prospect and pilot identities outside this public repository. |
 
 A leftover root `CNAME` exists and is **not** the Pages source of truth. The published custom-domain file is `site/CNAME`.
 

@@ -2,7 +2,7 @@
 
 Overdrachtsdocument voor deze repository. Lees dit eerst als je het project overneemt, zonder eerdere chatgeschiedenis.
 
-Actuele productregels staan hier en in [`AGENTS.md`](./AGENTS.md). Oudere mappen in de root (`CLAUDE.md`, `business/`, `marketing/`, `leadgen/`, `templates/`, `seo/`, `inbox/`, `verkenning-mkb-2026-09/`) horen bij een **eerdere** positionering. Gebruik die niet als bron voor het huidige aanbod of de live site.
+Actuele productregels staan hier, in [`AGENTS.md`](./AGENTS.md) en in [`ICP.md`](./ICP.md). Oudere mappen in de root (`CLAUDE.md`, `business/`, `marketing/`, `leadgen/`, `templates/`, `seo/`, `inbox/`, `verkenning-mkb-2026-09/`) horen bij een **eerdere** positionering. Gebruik die niet als bron voor het huidige aanbod of de live site.
 
 ## Wat is Spilwerk · Tender Intelligence?
 
@@ -15,7 +15,7 @@ Actuele productregels staan hier en in [`AGENTS.md`](./AGENTS.md). Oudere mappen
 
 **Waardepropositie:** elke maandagochtend een kort, beslisgericht rapport op bedrijfsprofiel. Per relevante tender staat het label **Inschrijven**, **Controleren** of **Overslaan**. Directie en calculatie hoeven daardoor geen uren te besteden aan kansloze of niet-passende bestekken.
 
-De live site noemt dit: *de externe aanbestedingsanalist voor MKB-installatiebedrijven*.
+De website opent met de vraag *Welke aanbesteding past bij uw bedrijf?*
 
 ## Positionering & Tarief (vastgesteld dec 2026)
 
@@ -36,6 +36,18 @@ Die blijven geparkeerd totdat de eerste betalende Tender Intelligence-klanten zi
 
 Toon naar klanten: Nederlands B2B, direct en feitelijk, zonder AI-buzzwords. De live site spreekt bezoekers aan met **u**.
 
+## Doelgroep en pilot
+
+Volledige kwalificatie- en afvalregels staan in [`ICP.md`](./ICP.md). Lees dat bestand vóór prospecting, outreach of Bid/No-Bid-rapporten.
+
+**Ideaal klantprofiel:** zelfstandige Nederlandse MKB-installatiebedrijven in de zakelijke markt / utiliteitsbouw. Disciplines: E, W (werktuigbouw / klimaat / HVAC / koeltechniek), totaalinstallateurs (E+W), of aangrenzend (brandmeld / beveiliging / duurzame energie) met utiliteits- of overheidservaring. Indicatief ~5–150 medewerkers, zonder eigen fulltime tendermanager. Beslissers: directie / eigenaar, bedrijfsleider of hoofd calculatie / werkvoorbereiding. Fase 1: primair Oost- en Midden-Nederland (Overijssel, Gelderland, Utrecht, Flevoland).
+
+**Afvalcriteria (kort):** geen dochters van grote installatieconcerns of PE-groepen (altijd een openbare overnamecheck); geen pure particuliere eenpitters; certificeringen en 24/7-storingsdienst alleen overnemen als ze openbaar vermeld staan, anders markeren als “niet gevonden op website, navragen”.
+
+**Pilot van december 2026**
+
+Vijf bedrijven zijn geselecteerd voor een vrijblijvende proef. Deelname en betaalbereidheid zijn nog niet bevestigd. Individuele profielen en de verzendlijst blijven buiten de openbare repository.
+
 ## Website & Hosting (`site/`)
 
 - Statische site, gehost via GitHub Pages op [https://spilwerk.nl](https://spilwerk.nl) (custom domain + Enforce HTTPS).
@@ -47,6 +59,7 @@ Bestanden in `site/`:
 | Bestand | Rol |
 |---|---|
 | `index.html` | Enkele landingspagina. Kleuren: donkerblauw `#0F172A`, accent `#0D9488`, lichtgrijs `#F8FAFC`. |
+| `installatie.svg` | Technische illustratie van het installatiewerk |
 | `privacy.html` | Privacyverklaring |
 | `CNAME` | `spilwerk.nl` plus afsluitende newline. Nodig voor het custom domain. |
 | `robots.txt` | Crawlers + sitemap-verwijzing |
@@ -106,4 +119,4 @@ Klant- en offertedata blijft lokaal (`offertes/`, `boekhouding/` staan in `.giti
 
 ## Voor AI-agents
 
-Lees [`AGENTS.md`](./AGENTS.md) voordat je iets wijzigt.
+Lees [`AGENTS.md`](./AGENTS.md) en [`ICP.md`](./ICP.md) voordat je iets wijzigt.

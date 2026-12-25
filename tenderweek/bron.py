@@ -17,7 +17,9 @@ TERMEN = re.compile(
     r"\b[ew][ -](?:installatie|onderhoud)|\be\s*[&+/]\s*w\b|\be en w\b|installatietechn|"
     r"ventilatie|luchtbehandel|klimaatinstall|klimaatbeheers|warmtepomp|koelinstall|"
     r"\bhvac\b|\bcv[ -]|sanitair|loodgieter|verwarmingsinstall|walstroom|"
-    r"brandmeld|ontruimingsalarm|beveiligingsinstall|inbraakdetect|noodverlichting",
+    r"brandmeld|ontruimingsalarm|beveiligingsinstall|inbraakdetect|noodverlichting|"
+    r"verlichtingsinstallatie|terreinverlichting|verkeersregelinstallatie|"
+    r"zonnepanelen|\bpv[ -]?installatie|\bsolar[ -]?carport",
     re.I,
 )
 

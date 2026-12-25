@@ -33,6 +33,14 @@ def pagina(n, *items):
 
 
 class Inname(unittest.TestCase):
+    def test_verlichting_en_zonnestroom_zijn_kandidaten(self):
+        for tekst in ("Terreinverlichtingsinstallaties", "Verkeersregelinstallaties",
+                      "Solarcarports", "solar carports", "PV-installatie", "zonnepanelen"):
+            with self.subTest(tekst=tekst):
+                invoer = rij(aanbestedingNaam="Onderhoud", opdrachtBeschrijving=tekst)
+                self.assertEqual(len(selecteer([invoer], NU)), 1)
+        self.assertFalse(selecteer([rij(aanbestedingNaam="Verlichting van de werkdruk")], NU))
+
     def test_gehele_grensdag(self):
         grens = NU.date() - timedelta(days=6)
         paginas = [pagina(0, rij(), rij(2, publicatieDatum="2026-12-19")),
