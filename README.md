@@ -15,7 +15,7 @@ Actuele productregels staan hier, in [`AGENTS.md`](./AGENTS.md) en in [`ICP.md`]
 
 **Waardepropositie:** elke maandagochtend een kort, beslisgericht rapport op bedrijfsprofiel. Per relevante tender staat het label **Inschrijven**, **Controleren** of **Overslaan**. Directie en calculatie hoeven daardoor geen uren te besteden aan kansloze of niet-passende bestekken.
 
-De live site noemt dit: *de externe aanbestedingsanalist voor MKB-installatiebedrijven*.
+De website opent met de vraag *Welke aanbesteding past bij uw bedrijf?*
 
 ## Positionering & Tarief (vastgesteld dec 2026)
 
@@ -59,6 +59,7 @@ Bestanden in `site/`:
 | Bestand | Rol |
 |---|---|
 | `index.html` | Enkele landingspagina. Kleuren: donkerblauw `#0F172A`, accent `#0D9488`, lichtgrijs `#F8FAFC`. |
+| `installatie.svg` | Technische illustratie van het installatiewerk |
 | `privacy.html` | Privacyverklaring |
 | `CNAME` | `spilwerk.nl` plus afsluitende newline. Nodig voor het custom domain. |
 | `robots.txt` | Crawlers + sitemap-verwijzing |
@@ -101,6 +102,9 @@ Na de eerste pilotreacties:
 1. Wekelijkse TenderNed-inname en PDF-generatie automatiseren.
 2. Zo nodig een licht intake-/onboardingformulier toevoegen.
 3. Het rapportformaat bijstellen op basis van de eerste klantreacties.
+
+Er is een [lokale proefversie voor de wekelijkse inname en de PDF](tenderweek/README.md).
+De analist controleert de documenten en het bedrijfsprofiel. Er draait geen automatische verzending.
 
 ## Privacy van deze repository
 

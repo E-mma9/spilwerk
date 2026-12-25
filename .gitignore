@@ -23,3 +23,9 @@ boekhouding/
 # Build artifacts
 node_modules/
 dist/
+
+# Lokale werkbestanden van de wekelijkse voorselectie
+beoordeling.json
+bron.json
+voorselectie.pdf
+proef.pdf
